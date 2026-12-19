@@ -1,0 +1,37 @@
+name: Free OSINT Tool Submission
+description: Propose a new free, open-source OSINT tool for TOOL_LIST*.md
+labels: [tool-submission]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Tool Name & URL
+      placeholder: "ExampleTool — https://github.com/org/tool"
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Target Catalogue
+      options:
+        - TOOL_LIST.md
+        - TOOL_LIST_BELLINGCAT.md
+        - TOOL_LIST_INTEL_TECHNIQUES.md
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: What it does & accepted input types
+      placeholder: "Checks public domain CT logs (accepts: domain)"
+    validations:
+      required: true
+  - type: checkboxes
+    id: policy
+    attributes:
+      label: Free & Ethics Verification
+      options:
+        - label: This tool is 100% free/open-source (no paid API key required).
+          required: true
+        - label: This tool is not malware, exploitware, credential-stuffing, or NSFW.
+          required: true

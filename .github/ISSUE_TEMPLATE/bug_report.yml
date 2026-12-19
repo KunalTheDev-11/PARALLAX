@@ -1,0 +1,35 @@
+name: Bug Report
+description: Report a bug or unexpected behavior in PARALLAX
+labels: [bug]
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: What happened?
+      description: Clear description of the bug and expected behavior.
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Go to ...
+        2. Click ...
+        3. See error
+    validations:
+      required: true
+  - type: input
+    id: env
+    attributes:
+      label: Environment (OS / Python / Docker / Browser)
+      placeholder: Windows 11 / Python 3.11 / Chrome 131
+    validations:
+      required: true
+  - type: checkboxes
+    id: safety
+    attributes:
+      label: Safety check
+      options:
+        - label: I removed all API keys, personal paths, and real private target data from this report.
+          required: true

@@ -1,0 +1,116 @@
+/* ==========================================================================
+   PARALLAX v2.0 Design Tokens — Obsidian Command Deck & Archival Daylight
+   ========================================================================== */
+
+:root {
+  --font-sans: 'Plus Jakarta Sans', 'Segoe UI', system-ui, -apple-system, sans-serif;
+  --font-display: 'Space Grotesk', 'Segoe UI', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', 'Cascadia Code', Consolas, monospace;
+
+  --radius-xs: 6px;
+  --radius-sm: 10px;
+  --radius-md: 14px;
+  --radius-lg: 18px;
+  --radius-xl: 22px;
+  --radius-pill: 9999px;
+
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --dur-fast: 140ms;
+  --dur-med: 240ms;
+
+  --sidebar-width: 248px;
+  --topbar-height: 60px;
+
+  /* Core Signal Accents */
+  --amber: #f59e0b;
+  --amber-fill: #f59e0b;
+  --amber-ink: #070a11;
+  --amber-dim: rgba(245, 158, 11, 0.13);
+  --amber-border: rgba(245, 158, 11, 0.38);
+
+  --emerald: #10b981;
+  --emerald-dim: rgba(16, 185, 129, 0.13);
+  --emerald-border: rgba(16, 185, 129, 0.36);
+
+  --cyan: #38bdf8;
+  --cyan-dim: rgba(56, 189, 248, 0.13);
+  --cyan-border: rgba(56, 189, 248, 0.34);
+
+  --rose: #f43f5e;
+  --rose-dim: rgba(244, 63, 94, 0.13);
+  --rose-border: rgba(244, 63, 94, 0.36);
+
+  --violet: #a78bfa;
+  --violet-dim: rgba(167, 139, 250, 0.13);
+  --violet-border: rgba(167, 139, 250, 0.34);
+}
+
+[data-theme='dark'] {
+  color-scheme: dark;
+  --bg-canvas: #05080f;
+  --bg-sidebar: rgba(8, 12, 20, 0.94);
+  --bg-topbar: rgba(7, 11, 18, 0.82);
+  --bg-card: rgba(13, 19, 31, 0.86);
+  --bg-card-strong: #101726;
+  --bg-elevated: #141e30;
+  --bg-input: #090e18;
+  --bg-hover: rgba(148, 163, 184, 0.085);
+
+  --text-primary: #f1f5f9;
+  --text-secondary: #9fb0c4;
+  --text-muted: #67778e;
+
+  --border-hairline: rgba(148, 163, 184, 0.12);
+  --border-subtle: rgba(148, 163, 184, 0.19);
+  --border-strong: rgba(148, 163, 184, 0.28);
+  --border-specular: rgba(255, 255, 255, 0.055);
+  --shadow-card: 0 14px 36px rgba(0, 0, 0, 0.44);
+  --shadow-drawer: -18px 0 56px rgba(0, 0, 0, 0.65);
+  --grid-line: rgba(148, 163, 184, 0.038);
+}
+
+[data-theme='light'] {
+  color-scheme: light;
+  --bg-canvas: #edf2f7;
+  --bg-sidebar: rgba(255, 255, 255, 0.95);
+  --bg-topbar: rgba(255, 255, 255, 0.88);
+  --bg-card: #ffffff;
+  --bg-card-strong: #ffffff;
+  --bg-elevated: #f5f7fb;
+  --bg-input: #f1f5f9;
+  --bg-hover: rgba(15, 23, 42, 0.055);
+
+  --text-primary: #0b1220;
+  --text-secondary: #3f4f66;
+  --text-muted: #617187;
+
+  --border-hairline: rgba(15, 23, 42, 0.09);
+  --border-subtle: rgba(15, 23, 42, 0.14);
+  --border-strong: rgba(15, 23, 42, 0.22);
+  --border-specular: rgba(255, 255, 255, 0.9);
+  --shadow-card: 0 10px 26px rgba(15, 23, 42, 0.065);
+  --shadow-drawer: -14px 0 42px rgba(15, 23, 42, 0.15);
+  --grid-line: rgba(15, 23, 42, 0.035);
+
+  --amber: #b45309;
+  --amber-fill: #d97706;
+  --amber-ink: #ffffff;
+  --amber-dim: rgba(217, 119, 6, 0.11);
+  --amber-border: rgba(180, 83, 9, 0.30);
+
+  --emerald: #047857;
+  --emerald-dim: rgba(5, 150, 105, 0.11);
+  --emerald-border: rgba(4, 120, 87, 0.30);
+
+  --cyan: #0369a1;
+  --cyan-dim: rgba(2, 132, 199, 0.11);
+  --cyan-border: rgba(3, 105, 161, 0.30);
+
+  --rose: #be123c;
+  --rose-dim: rgba(225, 29, 72, 0.10);
+  --rose-border: rgba(190, 18, 60, 0.30);
+
+  --violet: #6d28d9;
+  --violet-dim: rgba(124, 58, 237, 0.10);
+  --violet-border: rgba(109, 40, 217, 0.30);
+}

@@ -1,0 +1,66 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "parallax-osint"
+version = "2.0.0"
+description = "Zero-cost, local-first, AI-assisted OSINT investigation workbench & orchestrator with 20,454 verified free tools."
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.11"
+authors = [{ name = "PARALLAX Contributors" }]
+keywords = ["osint", "investigation", "threat-intelligence", "geoint", "security", "gemini", "fastapi"]
+classifiers = [
+  "Development Status :: 5 - Production/Stable",
+  "Environment :: Web Environment",
+  "Framework :: FastAPI",
+  "Intended Audience :: Information Technology",
+  "Intended Audience :: Science/Research",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Security",
+]
+dependencies = [
+  "fastapi>=0.115.0",
+  "uvicorn>=0.30.0",
+  "google-genai>=1.0.0",
+  "httpx>=0.27.0",
+  "requests>=2.31.0",
+  "PyYAML>=6.0",
+  "python-dotenv>=1.0.0",
+  "pydantic>=2.0.0",
+  "tenacity>=8.0.0",
+  "dnspython>=2.6.0",
+  "certifi>=2024.0.0",
+  "tzdata>=2024.1",
+  "pillow>=10.0.0",
+  "opencv-python>=4.10.0",
+  "numpy>=1.26.0",
+  "imagehash>=4.3.0",
+  "exifread>=3.5.0",
+  "pypdf>=7.0.0",
+  "mmh3>=5.0.0",
+  "openlocationcode>=1.0.1",
+  "phonenumbers>=9.0.0",
+  "tldextract>=5.4.0",
+  "email-validator>=2.2.0",
+  "python-whois>=0.9.5",
+  "beautifulsoup4>=4.12.0",
+  "lxml>=5.0.0",
+]
+
+[project.scripts]
+parallax = "parallax_cli:main"
+
+[project.urls]
+Homepage = "https://github.com/YOUR_ORG/parallax"
+Documentation = "https://github.com/YOUR_ORG/parallax#readme"
+Issues = "https://github.com/YOUR_ORG/parallax/issues"
+Security = "https://github.com/YOUR_ORG/parallax/blob/main/SECURITY.md"
+
+[tool.setuptools]
+py-modules = ["server", "parallax_cli"]
+packages = ["backend"]

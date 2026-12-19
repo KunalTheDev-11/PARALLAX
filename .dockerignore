@@ -1,0 +1,15 @@
+.venv/
+.env
+bin/
+tool_envs/
+tools_repos/
+runs/
+__pycache__/
+*.pyc
+*.db
+.pytest_cache/
+.git/
+node_modules/
+None/
+.github/
+*.egg-info/

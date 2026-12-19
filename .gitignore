@@ -1,0 +1,17 @@
+.env
+.venv/
+bin/
+tool_envs/
+tools_repos/
+__pycache__/
+*.pyc
+runs/
+*.db
+*.db-wal
+*.db-shm
+.pytest_cache/
+node_modules/
+None/
+dist/
+build/
+*.egg-info/

@@ -1,0 +1,26 @@
+project: parallax
+version: 2.0.0
+ai:
+  provider: gemini
+  model: gemini-3.5-flash-lite
+  synthesis_model: gemini-4-hydrogen
+  json_mode: true
+  max_retries: 3
+tool_lists_dir: .
+tool_lists:
+  - TOOL_LIST.md
+  - TOOL_LIST_BELLINGCAT.md
+  - TOOL_LIST_INTEL_TECHNIQUES.md
+execution:
+  default_profile: fast
+  cache_ttl_hours: 24
+  timeout_seconds: 35
+security:
+  require_authorization_confirmation: true
+  block_malware_repos:
+    - zeeeepa/spyder-osint2
+output:
+  runs_dir: runs
+  write_markdown: true
+  write_json: true
+  write_graph_html: true

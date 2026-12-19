@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PARALLAX — Tactical OSINT Command Center</title>
+    <script>
+      (function () {
+        try {
+          var t = localStorage.getItem('parallax_theme');
+          if (t === 'light' || t === 'dark') {
+            document.documentElement.setAttribute('data-theme', t);
+          }
+        } catch (e) {}
+      })();
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/styles/tokens.css?v=20261219h" />
+    <link rel="stylesheet" href="/styles/layout.css?v=20261219h" />
+    <link rel="stylesheet" href="/styles/components.css?v=20261219h" />
+  </head>
+  <body>
+    <div class="ambient-grid" aria-hidden="true"></div>
+    <div class="ambient-glow" aria-hidden="true"></div>
+    <div class="ambient-vignette" aria-hidden="true"></div>
+
+    <div class="app-shell">
+      <aside class="sidebar" id="sidebar-root" aria-label="Primary navigation"></aside>
+
+      <div class="main-column">
+        <header class="topbar" id="topbar-root"></header>
+        <main class="workspace" id="workspace-root" tabindex="-1"></main>
+      </div>
+    </div>
+
+    <div id="drawer-root"></div>
+    <div id="palette-root"></div>
+    <div id="auth-modal-root"></div>
+    <div class="toast-stack" id="toast-root" aria-live="polite"></div>
+
+    <script type="module" src="/src/main.js?v=20261219h"></script>
+  </body>
+</html>
