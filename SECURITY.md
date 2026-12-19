@@ -4,8 +4,7 @@
 
 Please report security issues privately (do **not** open a public GitHub issue with exploit details, leaked credentials, or active target data):
 
-- **Email:** `kunalkartikeya11january@gmail.com` *(replace with your real contact before publishing)*
-- **GitHub Security Advisories:** Enable Private Vulnerability Reporting under the repository's **Security** tab.
+- **Email:** `kunalkartikeya11january@gmail.com` 
 
 We aim to acknowledge reports within 72 hours and coordinate fixes responsibly.
 
